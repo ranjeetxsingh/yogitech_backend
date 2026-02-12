@@ -1,0 +1,13 @@
+const mongoose = require('mongoose');
+
+const uri = 'mongodb://127.0.0.1:27017/yogitech';
+
+mongoose.connect(uri)
+  .then(() => {
+    console.log('Successfully connected to MongoDB');
+    process.exit(0);
+  })
+  .catch(err => {
+    console.error('Connection error:', err);
+    process.exit(1);
+  });
